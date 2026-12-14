@@ -1,4 +1,4 @@
 @echo off
-meson setup build
-cd build
-meson compile
+meson setup build --reconfigure
+if errorlevel 1 exit /b 1
+meson compile -C build

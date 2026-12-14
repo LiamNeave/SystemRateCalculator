@@ -1,5 +1,5 @@
 #!/bin/bash
+set -e
 
-meson setup build
-cd build
-meson compile
+meson setup build --reconfigure
+meson compile -C build

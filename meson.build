@@ -3,6 +3,7 @@ project(
     'cpp',
     default_options: [
         'cpp_std=c++17',
+        'warning_level=3',
     ]
 )
 
@@ -14,7 +15,8 @@ dep = dependency(
 src = [
     'src/main.cpp',
     'src/Item.cpp',
-    'src/Item.h',
+    'src/Process.cpp',
+    'src/System.cpp',
 ]
 
 executable(

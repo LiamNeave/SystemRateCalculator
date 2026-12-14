@@ -1,17 +1,16 @@
-#include "process.h"
 #include "Item.h"
 
 Item::Item(int num) : Id(num) {}
 
-int Item::GetId() {
+int Item::GetId() const {
     return Id;
 }
 
-const std::string Item::GetName() {
+std::string Item::GetName() const {
     return "Not Implemented";
 }
 
-std::vector<Process> Item::GetUses() {
+std::vector<Process> Item::GetUses() const {
     std::vector<Process> Processes;
     return Processes;
 }

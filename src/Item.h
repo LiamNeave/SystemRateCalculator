@@ -1,5 +1,5 @@
 #pragma once
-#include "process.h"
+#include "Process.h"
 #include <string>
 #include <vector>
 
@@ -12,10 +12,8 @@ private:
 public:
     Item(int num);
 
-    int GetId();
-    const std::string GetName();
-    std::vector<Process> GetUses();
+    int GetId() const;
+    std::string GetName() const;
+    std::vector<Process> GetUses() const;
 
 };
-
-
