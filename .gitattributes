@@ -1,0 +1,10 @@
+#Format Line Endings
+* text=auto
+
+#Non-Dev Related Files
+.gitattributes export-ignore
+.gitignore export-ignore
+.github export-ignore
+tests/ export-ignore
+docs/ export-ignore
+README.md export-ignore
