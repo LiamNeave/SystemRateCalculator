@@ -1,7 +1,7 @@
 # This entire .build should be configured for your project
 # Whats in this build file is mostly for your own reference
 project(
-    'Template', 
+    'RateCalculator', 
     'cpp', 
     default_options: [
         'cpp_std=c++17', #change vertion here
